@@ -1,0 +1,391 @@
+
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+}
+
+/* starts of common css */
+
+h1, h2, h3, h4, h5, h6, p, ul, ol, span {
+    margin: 0;
+    padding: 0;
+}
+
+
+#container{
+    max-width: 1440px;
+    margin: auto;
+    
+}
+
+a{
+    text-decoration: none;
+}
+ul, ol{
+    list-style: none;
+}
+
+.btn{
+    padding: 20px 43px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   gap: 11px;
+}
+
+.btn--primary:hover,
+.btn--primary{
+    background: #fc0;
+    color: #fff;
+    border-radius: 20px;
+}
+.btn--outline{
+    padding: 18px 20px;
+    color: #353535;
+    border: 1px solid #353535;
+    border-radius: 20px;
+}
+
+.btn--outline:hover{
+    background: #353535;
+    color: #fff;  
+}
+
+.btn--primary:hover{
+    background: #fff;
+    color: rgb(255, 196, 0);
+    border: 1px solid rgb(255, 200, 0);
+}
+
+/* end of common css */
+
+/* navbar  starts */
+#mymanu a{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 15px;
+line-height: 200%;
+color: #353535;
+text-transform: uppercase;
+padding: 18px 28px 5px;
+border-bottom: 1px solid transparent;
+}
+#mymanu a:hover,
+#mymanu a.active{
+    border-bottom: 1px solid #353535;
+}
+
+/* navbar ends */
+
+/* banner starts */
+
+#banner {
+    padding: 56px 0 156px;
+}
+
+#banner h4{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 24px;
+color: #353535;
+}
+
+
+#banner h1{
+font-family: var(--second-family);
+font-weight: 700;
+font-size: 64px;
+color: #353535;
+margin: 15px 0 25px;
+}
+    
+#banner p{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 180%;
+color: #353535;
+}
+#banner .btn--primary{
+    margin-top: 38px;
+}
+
+#banner .btn--outline{
+    margin-top: 38px;
+    margin-left: 10px;
+}
+
+#banner .follow{
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+}
+#banner .follow p {
+    margin-bottom: 0;
+    
+}
+
+#banner .banner_social_icons {
+    display: flex;
+    align-items: center;
+}
+#banner .banner_social_icons a {
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+    color: var(--black);
+    padding: 10px;
+    background: #f4f3f3;
+    border-radius: 50%;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+
+#banner .mouse a {
+    position: absolute ;
+    left: 48%;
+    color: var(--black);
+    
+}
+
+/* banner ends */
+
+/* About  starts */
+
+#about {
+    background: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+    padding-top: 26px;
+    position: center;
+   max-width: 1440px;
+   margin: auto;
+}
+
+#about h2 {
+font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+color: #353535;
+}
+
+#about p {
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+color: #353535;
+margin: 26px 0 45px;
+}
+#about a {
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+border: 1px solid #000;
+padding: 20px 43px;
+border-radius: 20px;
+}
+
+
+#about .ellipse {
+    position: absolute;
+    right: 9px;
+    bottom: -1px;
+}
+
+
+/* About ends */
+
+
+/* Quality Starts*/
+
+#Quality {
+    padding: 100px 0;
+    margin-left: 130px;
+}
+
+#Quality .cardbox {
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background:   #fff;
+border-radius: 20px;
+text-align: center;
+margin: 16px;
+width:calc(33.333% - 32px);
+width: 350px;
+height: 367px;
+ padding: 47px;
+  
+
+}
+
+
+#Quality .cardbox h3 {
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 22px;
+line-height: 180%;
+text-align: center;
+color:#353535;
+margin: 20px 0 15px;
+}
+
+#Quality .cardbox p {
+
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 190%;
+text-align: center;
+color: #7a7a7a;
+}
+
+
+/* Quality Ends */
+
+/*  Branding Starts */
+
+#Branding {
+    background: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+    border-radius: 30px;
+width: 1300px;
+height: 473px;
+margin: auto;
+position: center;
+
+}
+
+#Branding .Brandingimg {
+    padding: 28px;
+   margin-left: 15px;
+   
+}
+
+
+#Branding h2{
+    font-family: var(--second-family);
+font-weight: 700;
+font-size: 44px;
+color: #353535;
+padding: 0 0 0 40px;
+
+}
+
+
+#Branding p{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+line-height: 190%;
+color: #353535;
+padding: 26px 40px 24px;
+
+}
+
+
+#Branding a{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+border: 1px solid #000;
+padding: 18px 38px;
+border-radius: 20px;
+margin-left: 40px;
+}
+
+#Branding .ellipse2{
+    position: absolute;
+  top: -40px;
+  right: 50px;
+  
+}
+
+/*  Branding Ends */
+
+/* Help Starts */
+#Help{
+    padding: 150px 0;
+}
+
+#Help  .d-flex{
+    border-radius: 20px;
+width: 380px;
+height: 95px;
+box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background: #fff;
+padding: 24px ;
+}
+
+#Help .helpimg{
+    padding: 17px 29px 18px;
+}
+
+
+
+
+#Help .helptext h5{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+margin-top: 10px;
+}
+
+#Help .helptext p{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 12px;
+line-height: 180%;
+color: #353535;
+margin-top: 1px;
+}
+   
+#Help .helptext2 h2{
+    font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+text-align: right;
+color: #353535;
+padding: 0 40px 0
+}
+
+#Help .helptext2 p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+text-align: right;
+color: #353535;
+padding: 26px 40px 32px ;
+}
+
+#Help .helptext2 .first h4{
+font-family: var(--second-family);
+font-weight: 700;
+font-size: 40px;
+text-align: right;
+color: #353535;
+}
+
+
+#Help .helptext2 .first p{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 14px;
+line-height: 180%;
+color: #353535;
+}
+
+
+
+/* Help Ends */
